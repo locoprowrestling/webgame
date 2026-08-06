@@ -30,7 +30,7 @@ Deploy by pushing to `main` — GitHub Pages serves the repo root automatically.
 
 ```text
 game.js            Phaser config; registers all scenes
-scenes/            Boot, Title, Select, Game, UI, LevelComplete, GameOver
+scenes/            Boot, Title, Select, LevelSelect, Game, UI, LevelComplete, GameOver, Ending
 src/characters.js  Roster data + per-trait physics
 src/obstacles.js   Obstacle registry: draw, dimensions, behavior
 src/saveSystem.js  localStorage save (stars + unlocked levels)
