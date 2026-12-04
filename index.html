@@ -247,6 +247,20 @@
       .knob { width: 20px; height: 20px; }
       #tv-speaker { width: 40px; height: 26px; }
     }
+    /* Site footer line */
+    #site-est {
+      position: fixed; left: 0; right: 0; bottom: 6px;
+      text-align: center;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.7);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+      pointer-events: none;
+    }
+    @media (max-height: 660px) and (orientation: landscape) {
+      #site-est { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -272,6 +286,7 @@
       <div id="tv-speaker"></div>
     </div>
   </div>
+  <p id="site-est">Website established April 23, 2026</p>
 
   <script>
     function resizeGame() {
